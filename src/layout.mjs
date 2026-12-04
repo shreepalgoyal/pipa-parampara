@@ -584,6 +584,8 @@ ${slug === 'en.html' ? `<link rel="alternate" hreflang="en" href="${SITE.url}/en
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${ogImage}">
 
+<meta name="google-site-verification" content="jEkoOw5HJUazNEQGRI4iAnqtYPFkYJ1Xv4zrL2VME1c" />
+
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
